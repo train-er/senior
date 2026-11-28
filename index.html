@@ -353,6 +353,18 @@
 
 
   .course-announcement{margin:0 0 32px;padding:22px 24px;border:2px solid #d28c70;border-radius:12px;background:#fff8f3;color:#1b4258;font-size:clamp(18px,2.6vw,26px);font-weight:700;line-height:1.7;text-align:center;}
+
+  .enrollment-flow{margin-top:56px;padding:32px;background:var(--paper-deep);border:1px solid var(--line);border-radius:16px;}
+  .enrollment-flow h3{margin:0 0 24px;color:var(--pine);font-size:24px;}
+  .flow-steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;}
+  .flow-steps li{padding:22px 18px;background:#fff;border:1px solid var(--line);border-radius:12px;line-height:1.8;}
+  .flow-number{display:flex;align-items:center;justify-content:center;width:36px;height:36px;margin-bottom:16px;border-radius:50%;background:var(--pine);color:#fff;font-weight:700;}
+  .flow-steps h4{font-size:17px;margin:0 0 10px;color:var(--pine);}
+  .flow-steps p{font-size:14px;margin:0;color:var(--sub-ink);}
+  .contact-mail-button{margin-top:20px;display:inline-block;padding:14px 24px;border:1px solid var(--pine);border-radius:6px;color:var(--pine);font-size:14px;font-weight:700;text-decoration:none;background:#fff;}
+  .contact-mail-button:hover{background:var(--paper-deep);}
+  @media(max-width:800px){.flow-steps{grid-template-columns:repeat(2,minmax(0,1fr));}}
+  @media(max-width:480px){.enrollment-flow{padding:22px 16px;}.enrollment-flow h3{font-size:21px;}.flow-steps{grid-template-columns:1fr;}.flow-steps li{padding:18px;}}
 </style>
 </head>
 <body>
@@ -649,6 +661,16 @@
         </tbody>
       </table>
     </div>
+
+    <div class="enrollment-flow" aria-labelledby="flow-title">
+      <h3 id="flow-title">お申し込み〜受講までの流れ</h3>
+      <ol class="flow-steps">
+        <li><span class="flow-number" aria-hidden="true">1</span><h4>申込フォームからエントリー</h4><p>必要事項を入力して、お申し込みください。</p></li>
+        <li><span class="flow-number" aria-hidden="true">2</span><h4>メールでご案内を受け取る</h4><p>開催日程・会場・お支払い方法をご案内します。</p></li>
+        <li><span class="flow-number" aria-hidden="true">3</span><h4>講習費のお支払い</h4><p>講習費のお支払いをもって、お申し込み完了となります。</p></li>
+        <li><span class="flow-number" aria-hidden="true">4</span><h4>講習を受講</h4><p>メールでご案内した日程・会場にて受講してください。</p></li>
+      </ol>
+    </div>
   </div>
 </section>
 
@@ -671,7 +693,8 @@
             <a href="apply.html" class="btn-primary">お申し込みはこちら</a>
             <a href="renew.html" class="btn-primary">更新の方はこちら</a>
           </div>
-          <div class="contact-note">お申込み後、日程・会場の詳細をメールにてご案内いたします。<br>資格更新は氏名と会員番号をご用意のうえ「更新の方はこちら」へお進みください。<br><a href="mailto:contact@strongbonds.co.jp">メールでお問い合わせ</a></div>
+          <div class="contact-note">お申込み後、日程・会場・講習費のお支払い方法をメールにてご案内いたします。<br>資格更新は氏名と会員番号をご用意のうえ「更新の方はこちら」へお進みください。</div>
+          <a class="contact-mail-button" href="mailto:contact@strongbonds.co.jp?subject=%E9%AB%98%E9%BD%A2%E8%80%85%E9%81%8B%E5%8B%95%E6%8C%87%E5%B0%8E%E5%A3%AB%C2%AE%20%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">メールでお問い合わせ</a>
         </div>
       </div>
     </div>
